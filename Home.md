@@ -1,4 +1,4 @@
-                               
+                      Need statement            
 People with special needs are Divyangs need assistance for there day to day activities like eating, buttoning the shirts, combing, wearing shoes, drinking. Design a way to help such people to carry out their day-to-day activities without assistance of another person. Your solution should concentrate on the ease and comfort of the user. 
 
 
